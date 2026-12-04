@@ -22,3 +22,22 @@ h1 {
 li {
   padding: 8px 0;
 }
+.controls { display: grid; gap: 0.5rem; }
+.controls input, .controls select, button {
+  font: inherit;
+  padding: 0.5rem;
+  max-width: 100%;
+}
+#catalog-results li {
+  list-style: none;
+  padding: 0.75rem;
+  border: 1px solid #111;
+  overflow-wrap: anywhere;
+}
+#catalog-results ul { padding: 0; }
+#catalog-results h2 { font-size: 1.1rem; }
+button { white-space: normal; cursor: pointer; }
+input:focus-visible, select:focus-visible, button:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}

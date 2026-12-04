@@ -2,11 +2,26 @@
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Learning Catalog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Каталог навчальних ресурсів</title>
   </head>
   <body>
-    <main id="app"></main>
+    <main id="app">
+      <h1>Каталог навчальних ресурсів</h1>
+      <section class="controls" aria-label="Добір ресурсів">
+        <label for="catalog-query">Пошук за назвою</label>
+        <input id="catalog-query" type="search" />
+        <label for="catalog-category">Категорія</label>
+        <select id="catalog-category">
+          <option value="all">Усі категорії</option>
+          <option value="language">Мови програмування</option>
+          <option value="tool">Інструменти розробки</option>
+        </select>
+        <button id="catalog-reset" type="button">Скинути умови</button>
+      </section>
+      <section id="catalog-results" aria-live="polite"></section>
+      <p id="catalog-selection" role="status"></p>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

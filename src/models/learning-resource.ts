@@ -6,4 +6,5 @@ export interface LearningResource {
   category: ResourceCategory;
   durationMinutes: number;
   completed: boolean;
+   description?: string;
 }

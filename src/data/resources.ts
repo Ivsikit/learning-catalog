@@ -4,7 +4,8 @@ export const resources: LearningResource[] = [
   { id: 1, title: 'Основи JavaScript',
     category: 'language', durationMinutes: 30, completed: true },
   { id: 2, title: 'Типізація TypeScript',
-    category: 'language', durationMinutes: 45, completed: false },
+  category: 'language', durationMinutes: 45, completed: false,
+  description: 'Перевірка типів функцій.' },
   { id: 3, title: 'Робота з Git',
     category: 'tool', durationMinutes: 60, completed: false },
 ];
