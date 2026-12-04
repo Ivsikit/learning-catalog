@@ -7,6 +7,4 @@ export const resources: LearningResource[] = [
     category: 'language', durationMinutes: 45, completed: false },
   { id: 3, title: 'Робота з Git',
     category: 'tool', durationMinutes: 60, completed: false },
-      { id: 4, title: 'Практика DOM',
-    category: 'tool', durationMinutes: 20, completed: false },
 ];
