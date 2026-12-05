@@ -19,6 +19,32 @@
         </select>
         <button id="catalog-reset" type="button">Скинути умови</button>
       </section>
+      <form id="resource-form" class="editor" novalidate>
+  <h2 id="editor-mode">Новий ресурс</h2>
+  <label>Назва
+    <input name="title" type="text" required />
+  </label>
+  <label>Категорія
+    <select name="category">
+      <option value="language">Мова програмування</option>
+      <option value="tool">Інструмент розробки</option>
+    </select>
+  </label>
+  <label>Тривалість у хвилинах
+    <input name="durationMinutes" type="number" min="1" step="1" />
+  </label>
+  <label>Опис
+    <textarea name="description"></textarea>
+  </label>
+  <button type="submit">Зберегти ресурс</button>
+  <button id="editor-cancel" type="button">Очистити / скасувати</button>
+  <p id="editor-message" role="alert"></p>
+</form>
+<section id="resource-actions" aria-label="Дії з ресурсом" hidden>
+  <button type="button" data-action="edit">Редагувати</button>
+  <button type="button" data-action="toggle">Змінити завершеність</button>
+  <button type="button" data-action="delete">Видалити</button>
+</section>
       <section id="catalog-results" aria-live="polite"></section>
       <p id="catalog-selection" role="status"></p>
     </main>
